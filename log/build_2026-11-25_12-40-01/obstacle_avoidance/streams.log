@@ -1,0 +1,24 @@
+[1.156s] Invoking command in '/home/lnjpit/robot_ws/src/obstacle_avoidance': PYTHONPATH=/home/lnjpit/robot_ws/build/obstacle_avoidance/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lnjpit/robot_ws/install/obstacle_avoidance/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/obstacle_avoidance build --build-base /home/lnjpit/robot_ws/build/obstacle_avoidance/build install --record /home/lnjpit/robot_ws/build/obstacle_avoidance/install.log --install-scripts $base/lib/obstacle_avoidance --single-version-externally-managed install_data
+[1.430s] running egg_info
+[1.450s] writing ../../build/obstacle_avoidance/obstacle_avoidance.egg-info/PKG-INFO
+[1.451s] writing dependency_links to ../../build/obstacle_avoidance/obstacle_avoidance.egg-info/dependency_links.txt
+[1.452s] writing entry points to ../../build/obstacle_avoidance/obstacle_avoidance.egg-info/entry_points.txt
+[1.452s] writing requirements to ../../build/obstacle_avoidance/obstacle_avoidance.egg-info/requires.txt
+[1.452s] writing top-level names to ../../build/obstacle_avoidance/obstacle_avoidance.egg-info/top_level.txt
+[1.486s] reading manifest file '../../build/obstacle_avoidance/obstacle_avoidance.egg-info/SOURCES.txt'
+[1.487s] writing manifest file '../../build/obstacle_avoidance/obstacle_avoidance.egg-info/SOURCES.txt'
+[1.487s] running build
+[1.488s] running build_py
+[1.488s] copying obstacle_avoidance/obstacle_avoidance.py -> /home/lnjpit/robot_ws/build/obstacle_avoidance/build/lib/obstacle_avoidance
+[1.488s] running install
+[1.498s] running install_lib
+[1.515s] copying /home/lnjpit/robot_ws/build/obstacle_avoidance/build/lib/obstacle_avoidance/obstacle_avoidance.py -> /home/lnjpit/robot_ws/install/obstacle_avoidance/lib/python3.12/site-packages/obstacle_avoidance
+[1.516s] byte-compiling /home/lnjpit/robot_ws/install/obstacle_avoidance/lib/python3.12/site-packages/obstacle_avoidance/obstacle_avoidance.py to obstacle_avoidance.cpython-312.pyc
+[1.518s] running install_data
+[1.518s] running install_egg_info
+[1.559s] removing '/home/lnjpit/robot_ws/install/obstacle_avoidance/lib/python3.12/site-packages/obstacle_avoidance-0.0.0-py3.12.egg-info' (and everything under it)
+[1.559s] Copying ../../build/obstacle_avoidance/obstacle_avoidance.egg-info to /home/lnjpit/robot_ws/install/obstacle_avoidance/lib/python3.12/site-packages/obstacle_avoidance-0.0.0-py3.12.egg-info
+[1.560s] running install_scripts
+[1.694s] Installing avoidance script to /home/lnjpit/robot_ws/install/obstacle_avoidance/lib/obstacle_avoidance
+[1.695s] writing list of installed files to '/home/lnjpit/robot_ws/build/obstacle_avoidance/install.log'
+[1.741s] Invoked command in '/home/lnjpit/robot_ws/src/obstacle_avoidance' returned '0': PYTHONPATH=/home/lnjpit/robot_ws/build/obstacle_avoidance/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lnjpit/robot_ws/install/obstacle_avoidance/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/obstacle_avoidance build --build-base /home/lnjpit/robot_ws/build/obstacle_avoidance/build install --record /home/lnjpit/robot_ws/build/obstacle_avoidance/install.log --install-scripts $base/lib/obstacle_avoidance --single-version-externally-managed install_data

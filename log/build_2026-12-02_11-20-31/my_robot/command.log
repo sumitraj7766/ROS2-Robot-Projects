@@ -1,0 +1,4 @@
+Invoking command in '/home/lnjpit/robot_ws/build/my_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/lnjpit/robot_ws/build/my_robot -- -j20 -l20
+Invoked command in '/home/lnjpit/robot_ws/build/my_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/lnjpit/robot_ws/build/my_robot -- -j20 -l20
+Invoking command in '/home/lnjpit/robot_ws/build/my_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/lnjpit/robot_ws/build/my_robot
+Invoked command in '/home/lnjpit/robot_ws/build/my_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/lnjpit/robot_ws/build/my_robot

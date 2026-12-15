@@ -1,0 +1,2 @@
+[console_scripts]
+avoidance = obstacle_avoidance.obstacle_avoidance:main

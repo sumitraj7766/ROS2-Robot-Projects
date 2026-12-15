@@ -1,0 +1,36 @@
+[0.006s] Invoking command in '/home/lnjpit/robot_ws/build/my_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/lnjpit/robot_ws/build/my_robot -- -j20 -l20
+[0.025s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.179s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.260s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.260s] -- Configured 'flake8' exclude dirs and/or files: 
+[0.261s] -- Added test 'lint_cmake' to check CMake code style
+[0.262s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.263s] -- Added test 'xmllint' to check XML markup files
+[0.264s] -- Configuring done (0.2s)
+[0.269s] -- Generating done (0.0s)
+[0.271s] -- Build files have been written to: /home/lnjpit/robot_ws/build/my_robot
+[0.283s] Invoked command in '/home/lnjpit/robot_ws/build/my_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/lnjpit/robot_ws/build/my_robot -- -j20 -l20
+[0.287s] Invoking command in '/home/lnjpit/robot_ws/build/my_robot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/lnjpit/robot_ws/build/my_robot
+[0.292s] -- Install configuration: ""
+[0.292s] -- Installing: /home/lnjpit/robot_ws/install/my_robot/share/my_robot/urdf
+[0.292s] -- Installing: /home/lnjpit/robot_ws/install/my_robot/share/my_robot/urdf/my_robot.urdf
+[0.292s] -- Installing: /home/lnjpit/robot_ws/install/my_robot/share/my_robot/worlds
+[0.292s] -- Installing: /home/lnjpit/robot_ws/install/my_robot/share/my_robot/worlds/empty.world
+[0.292s] -- Installing: /home/lnjpit/robot_ws/install/my_robot/share/my_robot/launch
+[0.292s] -- Installing: /home/lnjpit/robot_ws/install/my_robot/share/my_robot/launch/gazebo.launch.py
+[0.292s] -- Up-to-date: /home/lnjpit/robot_ws/install/my_robot/share/ament_index/resource_index/package_run_dependencies/my_robot
+[0.292s] -- Installing: /home/lnjpit/robot_ws/install/my_robot/share/ament_index/resource_index/parent_prefix_path/my_robot
+[0.292s] -- Up-to-date: /home/lnjpit/robot_ws/install/my_robot/share/my_robot/environment/ament_prefix_path.sh
+[0.292s] -- Up-to-date: /home/lnjpit/robot_ws/install/my_robot/share/my_robot/environment/ament_prefix_path.dsv
+[0.292s] -- Up-to-date: /home/lnjpit/robot_ws/install/my_robot/share/my_robot/environment/path.sh
+[0.293s] -- Up-to-date: /home/lnjpit/robot_ws/install/my_robot/share/my_robot/environment/path.dsv
+[0.293s] -- Up-to-date: /home/lnjpit/robot_ws/install/my_robot/share/my_robot/local_setup.bash
+[0.293s] -- Up-to-date: /home/lnjpit/robot_ws/install/my_robot/share/my_robot/local_setup.sh
+[0.293s] -- Up-to-date: /home/lnjpit/robot_ws/install/my_robot/share/my_robot/local_setup.zsh
+[0.293s] -- Up-to-date: /home/lnjpit/robot_ws/install/my_robot/share/my_robot/local_setup.dsv
+[0.293s] -- Installing: /home/lnjpit/robot_ws/install/my_robot/share/my_robot/package.dsv
+[0.293s] -- Up-to-date: /home/lnjpit/robot_ws/install/my_robot/share/ament_index/resource_index/packages/my_robot
+[0.293s] -- Up-to-date: /home/lnjpit/robot_ws/install/my_robot/share/my_robot/cmake/my_robotConfig.cmake
+[0.293s] -- Up-to-date: /home/lnjpit/robot_ws/install/my_robot/share/my_robot/cmake/my_robotConfig-version.cmake
+[0.293s] -- Up-to-date: /home/lnjpit/robot_ws/install/my_robot/share/my_robot/package.xml
+[0.294s] Invoked command in '/home/lnjpit/robot_ws/build/my_robot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/lnjpit/robot_ws/build/my_robot
